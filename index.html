@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudyBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>StudyBuddy - Smart Study Assistant</h1>
+
+        <div class="form-container">
+            <h2>Add Subject</h2>
+            <form id="subject-form">
+                <input type="text" id="name" placeholder="Subject Name" required>
+                <input type="number" id="units" placeholder="Total Units" min="1" required>
+                <input type="date" id="exam_date" required>
+                <button type="submit">Add Subject</button>
+            </form>
+            <p id="form-message"></p>
+        </div>
+
+        <div class="schedule-container">
+            <h2>Study Schedule</h2>
+            <button id="generate-btn">Generate Schedule</button>
+            <div id="schedule-output"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
